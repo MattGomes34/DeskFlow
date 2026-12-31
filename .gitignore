@@ -1,0 +1,14 @@
+node_modules/
+build/
+.env
+.env.*
+!.env.example
+
+.agents/
+.claude/
+.cursor/
+.devin/
+.windsurf/
+
+coverage/
+*.log
